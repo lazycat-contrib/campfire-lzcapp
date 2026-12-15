@@ -8,8 +8,8 @@ application:
 services:
   once-campfire:
     # ghcr.io/basecamp/once-campfire:v1.4.3
-    # upstream: ghcr.io/basecamp/once-campfire:v1.8.0
-    image: registry.lazycat.cloud/czyt/basecamp/once-campfire:1c838bb302acc97c
+    # upstream: ghcr.io/basecamp/once-campfire:v1.9.0
+    image: registry.lazycat.cloud/czyt/basecamp/once-campfire:3a734a7dcccca221
     user: root
     environment:
       - SECRET_KEY_BASE={{stable_secret "campfire#secret_key"}}
